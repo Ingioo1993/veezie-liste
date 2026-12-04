@@ -1,0 +1,9 @@
+# Inserire solo URL di liste pubbliche autorizzate, uno per riga.
+https://pastebin.com/raw/KgQ4jTy6
+https://raw.githubusercontent.com/webassistance/lista-veezie/main/lista_domini.txt
+https://pastebin.com/raw/2H8u433W
+https://pastebin.com/raw/pWx8Ywug
+https://dub.sh/t3kCLOUD-Veezie-Lista-Auto
+https://pastebin.com/raw/UceHbVrU
+https://pastebin.com/raw/cfhdZuLk
+https://pastebin.com/raw/qjvecna1
