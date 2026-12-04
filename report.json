@@ -1,0 +1,46 @@
+{
+  "updated_utc": "2026-12-04T10:45:37.240113+00:00",
+  "unique_count": 104,
+  "sources": [
+    {
+      "source": "https://pastebin.com/raw/KgQ4jTy6",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "source": "https://raw.githubusercontent.com/webassistance/lista-veezie/main/lista_domini.txt",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "source": "https://pastebin.com/raw/2H8u433W",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "source": "https://pastebin.com/raw/pWx8Ywug",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "https://dub.sh/t3kCLOUD-Veezie-Lista-Auto",
+      "status": "unavailable",
+      "count": 0
+    },
+    {
+      "source": "https://pastebin.com/raw/UceHbVrU",
+      "status": "unavailable",
+      "count": 0
+    },
+    {
+      "source": "https://pastebin.com/raw/cfhdZuLk",
+      "status": "ok",
+      "count": 70
+    },
+    {
+      "source": "https://pastebin.com/raw/qjvecna1",
+      "status": "unavailable",
+      "count": 0
+    }
+  ]
+}
